@@ -17,7 +17,7 @@ Download the zip of the repositry. [Here](https://github.com/GetSomePanda/Persis
 Execute the addCellPhone.sql thats inside the zip file on you're altislife database.
 This will create a cellphone table which will save all messages.
 
-### Step 3
+### Step 3 (Adding Client Scripts)
 
 Open my persistent messages Altis_Life.Altis, also open you're current Altis_Life.Altis,
 Now basically what you will be doing is adding / chaging what I have done to you're current mission.
@@ -43,3 +43,22 @@ Then go to the session foldder, open the file copy and paste all of the text in 
 
 Then go to my init file inside the core folder, open it, then copy the line and put it under [] call life_fnc_setupEVH; in you're init file that is located in the core folder of your mission.
 
+Now go back to my Altis_Life.Altis folder then go into the dialog folder, copy the cell_phone + oldmessages file into your dialog folder.
+Then open the masterhandler and copy the line and put it in your masterhandler at the bottom.
+
+Now you are finished with the client stuff. You are pretty much nearly done just the server stuff and you are ready.
+
+### Step 4 (Adding Server Scripts)
+
+Go to your life_server and my life_server.
+
+Copy my functions file and paste it in your life_server, make sure you click replace.
+
+Then open the config file and copy the 3 lines under the class MYSQL, paste these lines under the existing lines under you're class MYSQL.
+
+Now the last step is to go into the functions folder then into the MYSQL folder, copy all the files in there and put it in you're functions\MySQL folder.
+
+Now you are done and able to use it.
+If you have any issues click [HERE](https://github.com/GetSomePanda/Persistent-Messages-AL-4.4/issues/new).
+
+Hopefully I explained it well enough for you to get it working :D.
