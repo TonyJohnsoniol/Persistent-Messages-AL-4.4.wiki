@@ -8,4 +8,7 @@ The setup for persistent messages is very easy you just need to follow every ste
 Be sure to make a backup of you're missions files, such as Altis_Life.Altis and life_server.
 
 
+### Step 1
+
+
 
