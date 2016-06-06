@@ -12,4 +12,21 @@ Be sure to make a backup of you're missions files, such as Altis_Life.Altis and 
 
 Download the zip of the repositry. [Here](https://github.com/GetSomePanda/Persistent-Messages-AL-4.4/archive/master.zip)
 
+### Step 2
+
+Execute the addCellPhone.sql thats inside the zip file on you're altislife database.
+This will create a cellphone table which will save all messages.
+
+### Step 3
+
+Open my persistent messages Altis_Life.Altis, also open you're current Altis_Life.Altis,
+Now basically what you will be doing is adding / chaging what I have done to you're current mission.
+
+Go to you're CFGRemoteExec.hpp and add these lines under the class functions make sure there near the end of the list.
+`F(DB_fnc_cellPhoneRequest,SERVER)
+F(DB_fnc_saveCellPhone,SERVER)	
+F(DB_fnc_getRealTime,SERVER)
+F(life_fnc_setupCellPhone,CLIENT)` 
+
+
 
