@@ -10,5 +10,6 @@ Be sure to make a backup of you're missions files, such as Altis_Life.Altis and 
 
 ### Step 1
 
+Download the zip of the repositry. [Here](https://github.com/GetSomePanda/Persistent-Messages-AL-4.4/archive/master.zip)
 
 
