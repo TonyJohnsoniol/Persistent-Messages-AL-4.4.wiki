@@ -33,16 +33,13 @@ Now open my Config_SpyGlass.hpp then open you're Config_SpyGlass.hpp
 Add the functions inside the arrays to your existing arrays. The arrays are the {}.
 Make sure you add them to the list already made, do not overwrite.
 
-Now go to the Functions.hpp and add this under class Life_Client_Core 
-`class CellPhone `
-`{`
-        `file = "core\cellphone";`
-	`class cellPhoneCheck {};`
-	`class setupCellPhone {};`
-	`class messagesMenu {};`
-	`class lbChanged {};`
-	`class deleteMessage {};`
-	`class replyMessage {};`
-`};`
+Now go to the Functions.hpp and copy the class Cellphone and put it under your Life_Client_Core.
 
+Now go into the core folder and copy the cellphone folder and put it in your core folder in your .Altis folder.
+
+Then go into my pmenu folder and copy the file and put it in your pmenu folder.
+
+Then go to the session foldder, open the file copy and paste all of the text in the file and add it to your fn_updateRequest.sqf.
+
+Then go to my init file inside the core folder, open it, then copy the line and put it under [] call life_fnc_setupEVH; in you're init file that is located in the core folder of your mission.
 
