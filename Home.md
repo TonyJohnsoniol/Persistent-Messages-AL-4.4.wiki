@@ -29,4 +29,20 @@ F(DB_fnc_getRealTime,SERVER)
 F(life_fnc_setupCellPhone,CLIENT)` 
 
 
+Now open my Config_SpyGlass.hpp then open you're Config_SpyGlass.hpp
+Add the functions inside the arrays to your existing arrays. The arrays are the {}.
+Make sure you add them to the list already made, do not overwrite.
+
+Now go to the Functions.hpp and add this under class Life_Client_Core 
+`class CellPhone `
+`{`
+        `file = "core\cellphone";`
+	`class cellPhoneCheck {};`
+	`class setupCellPhone {};`
+	`class messagesMenu {};`
+	`class lbChanged {};`
+	`class deleteMessage {};`
+	`class replyMessage {};`
+`};`
+
 
