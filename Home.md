@@ -40,6 +40,7 @@ Now go into the core folder and copy the cellphone folder and put it in your cor
 https://gyazo.com/bd51c1bb3d6af6e338c746d15a03d1b1
 
 Then go into my pmenu folder and copy the file and put it in your pmenu folder.
+https://gyazo.com/bd8b243f802d4997d6c38ac7ece47c82
 
 Then go to the session foldder, open the file copy and paste all of the text in the file and add it to your fn_updateRequest.sqf.
 
