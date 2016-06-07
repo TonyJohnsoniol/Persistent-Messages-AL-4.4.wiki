@@ -66,6 +66,7 @@ Then open the config file and copy the 3 lines under the class MYSQL, paste thes
 https://gyazo.com/76dce3e42da83cd7deabcae0e4d28cb8
 
 Now the last step is to go into the functions folder then into the MYSQL folder, copy all the files in there and put it in you're functions\MySQL folder.
+https://gyazo.com/a4b95a1f768156bc2778df4144f8ed0f
 
 Now you are done and able to use it.
 If you have any issues click [HERE](https://github.com/GetSomePanda/Persistent-Messages-AL-4.4/issues/new).
