@@ -37,6 +37,7 @@ Now go to the Functions.hpp and copy the class Cellphone and put it under your L
 https://gyazo.com/c18c0f6163063aab00509075d71eea18
 
 Now go into the core folder and copy the cellphone folder and put it in your core folder in your .Altis folder.
+https://gyazo.com/bd51c1bb3d6af6e338c746d15a03d1b1
 
 Then go into my pmenu folder and copy the file and put it in your pmenu folder.
 
