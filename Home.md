@@ -60,6 +60,7 @@ Now you are finished with the client stuff. You are pretty much nearly done just
 Go to your life_server and my life_server.
 
 Copy my functions file and paste it in your life_server, make sure you click replace.
+https://gyazo.com/238ac9b607fc8dad7dc0380f3658d0a0
 
 Then open the config file and copy the 3 lines under the class MYSQL, paste these lines under the existing lines under you're class MYSQL.
 
