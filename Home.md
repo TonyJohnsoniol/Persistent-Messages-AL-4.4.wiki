@@ -63,6 +63,7 @@ Copy my functions file and paste it in your life_server, make sure you click rep
 https://gyazo.com/238ac9b607fc8dad7dc0380f3658d0a0
 
 Then open the config file and copy the 3 lines under the class MYSQL, paste these lines under the existing lines under you're class MYSQL.
+https://gyazo.com/76dce3e42da83cd7deabcae0e4d28cb8
 
 Now the last step is to go into the functions folder then into the MYSQL folder, copy all the files in there and put it in you're functions\MySQL folder.
 
