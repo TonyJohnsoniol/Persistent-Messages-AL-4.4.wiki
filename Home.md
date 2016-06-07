@@ -43,11 +43,15 @@ Then go into my pmenu folder and copy the file and put it in your pmenu folder.
 https://gyazo.com/bd8b243f802d4997d6c38ac7ece47c82
 
 Then go to the session foldder, open the file copy and paste all of the text in the file and add it to your fn_updateRequest.sqf.
+https://gyazo.com/01c08687bb676ec388a98b8a76dc21a2
 
 Then go to my init file inside the core folder, open it, then copy the line and put it under [] call life_fnc_setupEVH; in you're init file that is located in the core folder of your mission.
+https://gyazo.com/5519f9dece57cd28b257ab366f3c3468
 
 Now go back to my Altis_Life.Altis folder then go into the dialog folder, copy the cell_phone + oldmessages file into your dialog folder.
+https://gyazo.com/51859878edb9b867330795abbc1b82c5
 Then open the masterhandler and copy the line and put it in your masterhandler at the bottom.
+https://gyazo.com/413c6b2bdec70d6f6ece3d7b8c6315fd
 
 Now you are finished with the client stuff. You are pretty much nearly done just the server stuff and you are ready.
 
