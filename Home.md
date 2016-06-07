@@ -28,6 +28,7 @@ F(DB_fnc_saveCellPhone,SERVER)
 F(DB_fnc_getRealTime,SERVER)
 F(life_fnc_setupCellPhone,CLIENT)` 
 
+![](https://gyazo.com/d4e5636f3e29282b8cddc7fe8540d067)
 
 Now open my Config_SpyGlass.hpp then open you're Config_SpyGlass.hpp
 Add the functions inside the arrays to your existing arrays. The arrays are the {}.
