@@ -34,6 +34,7 @@ Add the functions inside the arrays to your existing arrays. The arrays are the 
 Make sure you add them to the list already made, do not overwrite.
 
 Now go to the Functions.hpp and copy the class Cellphone and put it under your Life_Client_Core.
+https://gyazo.com/c18c0f6163063aab00509075d71eea18
 
 Now go into the core folder and copy the cellphone folder and put it in your core folder in your .Altis folder.
 
